@@ -25,6 +25,30 @@ type Project = {
 
 export const projects: Project[] = [
   {
+    name: "LogLens",
+    summary: "Finds brute-force logins and web scans in SSH and web server logs, with an exportable report.",
+    stack: ["TypeScript", "React", "Tailwind", "Vitest"],
+    links: [{ label: "View code", href: "https://github.com/akaaash101/loglens" }],
+  },
+  {
+    name: "PhishCheck",
+    summary: "Checks a raw email for signs of phishing, including SPF, DKIM and DMARC results, and explains each warning.",
+    stack: ["TypeScript", "React", "Tailwind", "Vitest"],
+    links: [{ label: "View code", href: "https://github.com/akaaash101/phishcheck" }],
+  },
+  {
+    name: "PassKit",
+    summary: "Rates password strength, checks known breaches without sending the password, and generates passphrases.",
+    stack: ["TypeScript", "React", "Web Crypto", "Vitest"],
+    links: [{ label: "View code", href: "https://github.com/akaaash101/passkit" }],
+  },
+  {
+    name: "AppTrack",
+    summary: "Tracks internship applications, deadlines and follow-ups, with CSV import and export.",
+    stack: ["TypeScript", "React", "Tailwind", "Vitest"],
+    links: [{ label: "View code", href: "https://github.com/akaaash101/apptrack" }],
+  },
+  {
     name: "Blackjack",
     summary: "A browser card game in plain JavaScript.",
     stack: ["JavaScript", "HTML", "CSS"],
