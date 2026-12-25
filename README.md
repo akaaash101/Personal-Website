@@ -7,7 +7,7 @@ Needs Node.js (LTS).
     npm run dev
 
 ## Editing content
-Change `content.ts`. The case study text is in `app/projects/gradestack/page.tsx`.
+Change `content.ts`.
 
 ## Build
     npm run build

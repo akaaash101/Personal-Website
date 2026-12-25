@@ -1,27 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --page: #f3f5f4;
-  --card: #ffffff;
-  --ink: #10201c;
-  --muted: #46544f;
-  --accent: #0b6b53;
-  --on-accent: #ffffff;
-  --line: #d5ddda;
-  --field: #6f817b;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --page: #101715;
-    --card: #17201d;
-    --ink: #e4edea;
-    --muted: #9daea8;
-    --accent: #5fcba8;
-    --on-accent: #101715;
-    --line: #2b3834;
-    --field: #687a74;
-  }
+  color-scheme: dark;
+  --page: #111113;
+  --card: #1b1b1e;
+  --ink: #ededef;
+  --muted: #a6a6ae;
+  --accent: #e4e4e7;
+  --on-accent: #111113;
+  --line: #303036;
+  --field: #6e6e77;
 }
 
 @theme inline {
@@ -34,7 +22,16 @@
   --color-line: var(--line);
   --color-field: var(--field);
   --font-sans: "IBM Plex Sans", system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
