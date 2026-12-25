@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --page: #f3f5f4;
+  --card: #ffffff;
+  --ink: #10201c;
+  --muted: #46544f;
+  --accent: #0b6b53;
+  --on-accent: #ffffff;
+  --line: #d5ddda;
+  --field: #6f817b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #101715;
+    --card: #17201d;
+    --ink: #e4edea;
+    --muted: #9daea8;
+    --accent: #5fcba8;
+    --on-accent: #101715;
+    --line: #2b3834;
+    --field: #687a74;
+  }
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-line: var(--line);
+  --color-field: var(--field);
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@utility link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
