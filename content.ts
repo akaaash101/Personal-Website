@@ -1,7 +1,7 @@
 // All site text lives here. Edit this file; the components don't need to change.
 
 export const site = {
-  url: "https://www.akaashsaini.com",
+  url: "https://akaashsaini.com",
   name: "Akaash Saini",
   location: "Toronto, Ontario",
   headline: "Cyber security student at TMU.",
